@@ -1,0 +1,92 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Omset Chicken Crush Pusat, November vs Desember 2026</title>
+<style>
+:root{--bg:#fdf8f4;--card:#fff;--ink:#2b1f1a;--mut:#8b7a70;--line:#f3e8e0;--soft:#fff3ec;--red:#e8452c;--red2:#ff9248;--shadow:0 8px 28px rgba(150,70,30,.08);color-scheme:light}
+:root[data-theme=dark]{--bg:#15100e;--card:#211a17;--ink:#f7f0ea;--mut:#b5a69c;--line:#33282a;--soft:#2d211c;--shadow:0 8px 28px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;padding:30px max(18px,calc((100% - 1148px)/2)) 56px;border-radius:0 0 32px 32px}
+header h1{margin:0;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.9}#big{font-size:clamp(36px,7vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1.15}#sub{opacity:.92}
+main{max-width:1180px;margin:-34px auto 0;padding:0 16px 32px;display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+section,.bar{background:var(--card);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.w{grid-column:1/-1}@media(max-width:800px){section{grid-column:1/-1}}
+h2{font-size:16px;margin:0 0 14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:8px;z-index:2;padding:12px 16px;border-radius:999px}
+.bar span{color:var(--mut);font-size:13px}
+button,select{font:inherit;color:var(--ink);background:var(--soft);border:0;border-radius:999px;padding:8px 16px;max-width:100%}
+button{cursor:pointer;transition:transform .15s}button:hover{transform:translateY(-1px)}
+button.on{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff}:focus-visible{outline:3px solid #f2a900}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.stats>div,#cc .ch{background:var(--soft);border-radius:16px;padding:16px}
+.stats b{display:block;margin:4px 0;font-size:24px;letter-spacing:-.01em}.stats span{color:var(--mut);font-size:13px}
+.ch{display:block;width:100%;text-align:left}#cc .ch:hover{box-shadow:var(--shadow)}
+.scroll{overflow:auto;max-height:560px;border-radius:12px}table{border-collapse:collapse;width:100%;white-space:nowrap}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+th{position:sticky;top:0;background:var(--card);cursor:pointer;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+th:nth-child(2),td:nth-child(2){text-align:left}tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+.cmp th:first-child,.cmp td:first-child{text-align:left}.cmp th:nth-child(2),.cmp td:nth-child(2){text-align:right}.cmp tbody tr{cursor:default}
+tfoot td{position:sticky;bottom:0;background:var(--soft);font-weight:700;border-bottom:0}
+</style></head><body>
+<header><h1>Omset Chicken Crush Pusat</h1><div id="big"></div><div id="sub"></div></header>
+<main>
+<div class="bar w"><select id="out" aria-label="Pilih outlet"></select><span>Tanggal</span><select id="da" aria-label="Dari tanggal"></select><span>sampai</span><select id="db" aria-label="Sampai tanggal"></select><button id="reset">Reset filter</button>
+<button id="theme" style="margin-left:auto"></button></div>
+<section class="w"><h2>November vs Desember (tanggal sama)</h2><div class="stats" id="cc"></div>
+<h2 style="margin-top:16px">Offline vs Online</h2><div class="scroll"><table class="cmp" id="oo"></table></div>
+<h2 style="margin-top:16px" id="dh">Per outlet</h2><div id="tabs" style="margin-bottom:8px"></div><div class="scroll"><table class="cmp" id="po"></table></div></section>
+<section class="w"><h2>Peringkat outlet (Desember)</h2><div class="scroll"><table id="tb"></table></div></section>
+</main>
+<script type="application/json" id="rec">[["Godean","2026-11-01",[1184000.0,911000.0,137000.0,279999.99,679038.0,1435400.0],[25,29,2,4,15,29]],["Signature","2026-11-01",[4657478.98,1735984.69,3219486.82,958499.98,901556.02,3318400.0],[52,26,46,15,19,40]],["Sleman City Hall","2026-11-01",[3664500.0,834000.0,3127000.0,188800.0,158493.0,764200.0],[86,29,41,2,4,9]],["Taman Siswa","2026-11-01",[895000.0,800000.0,0.0,504000.02,485311.02,1265000.0],[30,22,0,5,8,17]],["Godean","2026-11-02",[878000.0,2890000.0,0.0,240000.0,117333.0,947200.0],[29,31,0,3,2,16]],["Signature","2026-11-02",[2344989.24,971993.55,2031989.19,845999.99,658971.01,1824600.0],[46,18,39,12,15,39]],["Sleman City Hall","2026-11-02",[767000.0,512000.0,655000.0,443200.0,139987.0,614800.0],[24,12,13,3,4,12]],["Taman Siswa","2026-11-02",[670000.0,534000.0,138000.0,166400.0,468939.0,880400.0],[20,16,3,4,9,18]],["Godean","2026-11-03",[862500.0,739000.0,0.0,254400.0,608879.0,786200.0],[24,21,0,4,12,15]],["Signature","2026-11-03",[1218494.64,1127994.78,2527989.38,718499.97,741179.0,1298400.0],[24,20,41,13,12,20]],["Sleman City Hall","2026-11-03",[1027500.0,676000.0,544000.0,0.0,269818.99,747000.0],[31,13,14,0,3,14]],["Taman Siswa","2026-11-03",[620000.0,650000.0,0.0,435199.99,292751.0,755000.0],[23,22,0,7,7,19]],["Godean","2026-11-04",[853500.0,916000.0,87000.0,200000.0,641770.0,991400.0],[25,26,4,4,12,17]],["Signature","2026-11-04",[3107982.5,762998.06,1111992.42,535500.0,251244.0,1180000.0],[51,13,29,6,4,20]],["Sleman City Hall","2026-11-04",[2194000.0,562000.0,1309000.0,0.0,130563.0,917100.0],[42,13,29,0,4,18]],["Taman Siswa","2026-11-04",[407000.0,927000.0,0.0,247200.0,227165.99,933200.0],[14,24,0,7,5,18]],["Godean","2026-11-05",[1098000.0,888000.0,156000.0,35200.0,575727.0,1165200.0],[33,21,6,1,13,18]],["Signature","2026-11-05",[1838988.14,741995.32,2470991.56,310500.0,618691.02,1501800.0],[27,15,45,4,15,25]],["Sleman City Hall","2026-11-05",[1278000.0,480000.0,865000.0,0.0,306008.99,785400.0],[32,12,18,0,7,11]],["Taman Siswa","2026-11-05",[647000.0,442000.0,0.0,267200.01,451748.0,1290600.0],[22,14,0,3,10,25]],["Godean","2026-11-06",[1234000.0,499000.0,249000.0,86400.0,877373.0,1082400.0],[36,23,4,1,15,20]],["Signature","2026-11-06",[1980990.95,1492994.14,2938984.38,183000.0,1455523.01,1588200.0],[34,28,43,3,27,25]],["Sleman City Hall","2026-11-06",[1325000.0,325000.0,1674000.0,0.0,157013.0,763100.0],[32,9,26,0,3,14]],["Taman Siswa","2026-11-06",[451000.0,574000.0,0.0,75200.0,629728.0,1672200.0],[15,15,0,2,14,29]],["Godean","2026-11-07",[1268000.0,781000.0,104000.0,49600.0,280427.99,1470000.0],[39,23,2,1,8,22]],["Signature","2026-11-07",[2367988.0,1631990.25,3029988.39,735000.0,612606.02,2475600.0],[42,26,37,5,11,34]],["Sleman City Hall","2026-11-07",[3189000.0,885000.0,2714000.0,84800.0,299620.99,378600.0],[78,23,48,1,5,8]],["Taman Siswa","2026-11-07",[474000.0,524000.0,0.0,104000.0,694110.0,751800.0],[11,15,0,3,11,11]],["Godean","2026-11-08",[1338000.0,638000.0,65000.0,131200.0,493609.0,1738800.0],[34,19,1,2,13,30]],["Signature","2026-11-08",[3753978.73,3859970.51,3643980.58,706499.98,1047575.02,2139200.0],[44,54,48,6,21,32]],["Sleman City Hall","2026-11-08",[3237000.0,1239000.0,3129000.0,80000.0,430854.99,860600.0],[66,22,53,1,6,15]],["Taman Siswa","2026-11-08",[1424000.0,769000.0,0.0,91200.0,454596.01,915600.0],[25,19,0,2,10,18]],["Godean","2026-11-09",[1223000.0,740000.0,25000.0,0.0,321206.0,1122400.0],[35,23,1,0,9,20]],["Signature","2026-11-09",[1942989.36,1163995.03,2649989.14,82500.0,351498.01,1796000.0],[34,24,44,1,10,36]],["Sleman City Hall","2026-11-09",[651000.0,453000.0,190000.0,145600.0,348174.0,518400.0],[21,12,6,1,6,10]],["Taman Siswa","2026-11-09",[484000.0,448000.0,0.0,0.0,264853.0,748200.0],[12,16,0,0,7,17]],["Godean","2026-11-10",[962000.0,1011000.0,0.0,83200.0,266015.0,1091600.0],[26,26,0,2,8,18]],["Signature","2026-11-10",[1642991.2,1085994.25,2127991.58,419999.99,397670.01,1820200.0],[29,22,36,6,9,33]],["Sleman City Hall","2026-11-10",[1227000.0,350000.0,740000.0,0.0,101017.0,1072500.0],[40,12,14,0,2,18]],["Taman Siswa","2026-11-10",[426000.0,563000.0,0.0,65600.0,503970.01,926400.0],[12,17,0,1,11,16]],["Godean","2026-11-11",[700000.0,537000.0,0.0,65600.0,663113.99,845200.0],[19,20,0,2,16,18]],["Signature","2026-11-11",[1562991.8,936992.43,2385989.28,311999.99,1241032.02,1614400.0],[27,17,45,5,21,24]],["Sleman City Hall","2026-11-11",[895000.0,333000.0,1152000.0,0.0,536030.0,545500.0],[23,12,19,0,7,12]],["Taman Siswa","2026-11-11",[995000.0,561000.0,44000.0,108799.99,1193229.99,566000.0],[24,14,1,1,21,14]],["Godean","2026-11-12",[989000.0,1023000.0,0.0,89600.0,481300.0,1120000.0],[28,29,0,2,14,24]],["Signature","2026-11-12",[1503993.26,734996.68,3979984.69,130500.0,846431.02,1872600.0],[28,13,64,2,18,23]],["Sleman City Hall","2026-11-12",[867000.0,199000.0,1353000.0,0.0,73435.0,532600.0],[31,6,24,0,2,11]],["Taman Siswa","2026-11-12",[959000.0,448000.0,0.0,35200.0,435163.0,1246400.0],[24,16,0,1,12,24]],["Godean","2026-11-13",[832000.0,524000.0,74000.0,118400.0,619927.01,778000.0],[21,15,2,3,11,18]],["Signature","2026-11-13",[1190995.72,906996.53,3873981.5,284999.99,375773.0,920800.0],[28,18,71,4,10,21]],["Sleman City Hall","2026-11-13",[1701000.0,1684000.0,1064000.0,0.0,110935.0,231600.0],[43,18,24,0,3,5]],["Taman Siswa","2026-11-13",[503000.0,385000.0,0.0,292800.01,425613.0,946600.0],[12,14,0,3,8,17]],["Godean","2026-11-14",[1353000.0,711000.0,60000.0,0.0,597217.99,1489200.0],[38,19,1,0,10,22]],["Signature","2026-11-14",[1273993.14,785997.63,4957977.07,316499.99,868279.0,2027200.0],[25,10,73,4,15,32]],["Sleman City Hall","2026-11-14",[1760000.0,512000.0,2501000.0,0.0,157792.0,830600.0],[41,13,37,0,4,14]],["Taman Siswa","2026-11-14",[606000.0,2899000.0,0.0,315200.0,398676.0,733600.0],[18,19,0,4,9,12]],["Godean","2026-12-01",[1398100.0,1011000.0,44000.0,338000.0,873085.02,996400.0],[36,28,1,6,15,22]],["Signature","2026-12-01",[967993.05,1110991.97,4456983.48,743999.97,1013298.01,1531400.0],[30,12,73,12,20,29]],["Sleman City Hall","2026-12-01",[1029000.0,380000.0,930000.0,0.0,131004.99,724200.0],[34,12,21,0,4,16]],["Taman Siswa","2026-12-01",[407000.0,423000.0,85000.0,283199.99,559073.01,1341800.0],[14,15,3,4,10,25]],["Godean","2026-12-02",[986600.0,1068000.0,0.0,115200.0,467202.0,1227400.0],[24,31,0,3,8,21]],["Signature","2026-12-02",[1648993.46,1285993.5,3091987.32,346499.99,596853.02,1694200.0],[32,27,50,4,15,27]],["Sleman City Hall","2026-12-02",[1062000.0,402000.0,505000.0,383000.0,72660.0,469800.0],[30,12,10,4,3,8]],["Taman Siswa","2026-12-02",[341000.0,479000.0,0.0,366399.99,442508.99,1086200.0],[12,17,0,7,12,19]],["Godean","2026-12-03",[936000.0,1088000.0,0.0,308799.98,831213.0,983200.0],[28,26,0,4,13,20]],["Signature","2026-12-03",[2807990.06,481995.91,1845990.81,931499.97,988292.01,1355800.0],[49,10,30,12,17,23]],["Sleman City Hall","2026-12-03",[1652000.0,317000.0,1172000.0,48000.0,133491.99,592500.0],[44,11,25,1,3,13]],["Taman Siswa","2026-12-03",[842000.0,690000.0,0.0,331200.0,447334.01,902600.0],[19,25,0,5,8,21]],["Godean","2026-12-04",[1645000.0,805000.0,0.0,667200.01,446913.01,884200.0],[49,20,0,9,8,17]],["Signature","2026-12-04",[1183995.96,317997.46,3418983.13,572999.99,751580.98,1296200.0],[28,6,52,9,15,21]],["Sleman City Hall","2026-12-04",[2488300.0,206000.0,1069000.0,203200.0,286268.99,820400.0],[55,5,20,2,5,14]],["Taman Siswa","2026-12-04",[618000.0,688000.0,0.0,412800.0,442838.01,845400.0],[18,18,0,8,10,15]],["Godean","2026-12-05",[1248000.0,625000.0,0.0,566400.01,472640.02,1124000.0],[40,25,0,9,11,20]],["Signature","2026-12-05",[2197990.48,534995.01,6125974.58,742499.98,586016.0,1678800.0],[58,10,97,10,14,26]],["Sleman City Hall","2026-12-05",[2432000.0,769000.0,2144000.0,72000.0,234805.0,524600.0],[50,17,28,1,4,9]],["Taman Siswa","2026-12-05",[603000.0,563000.0,0.0,366400.01,447114.98,1149200.0],[17,13,0,7,10,18]],["Godean","2026-12-06",[806000.0,1034000.0,269000.0,166800.0,898718.0,1212400.0],[23,28,3,2,19,22]],["Signature","2026-12-06",[1773989.25,386997.71,5204976.28,1291499.97,552183.02,1786800.0],[47,12,64,15,10,30]],["Sleman City Hall","2026-12-06",[2132200.0,438900.0,2333000.0,0.0,90406.99,611800.0],[52,18,43,0,2,7]],["Taman Siswa","2026-12-06",[695000.0,543000.0,0.0,269400.0,454042.99,1484600.0],[20,15,0,5,10,27]],["Godean","2026-12-07",[1361000.0,723000.0,399000.0,188800.0,590911.0,1152600.0],[41,19,5,3,12,23]],["Signature","2026-12-07",[1432992.7,1692992.29,3372985.73,1688999.96,925357.03,1272200.0],[30,11,54,23,19,21]],["Sleman City Hall","2026-12-07",[1356000.0,276000.0,1142000.0,52800.0,166779.01,523400.0],[36,12,28,1,4,7]],["Taman Siswa","2026-12-07",[580000.0,799000.0,0.0,484799.99,225138.0,785600.0],[15,19,0,7,6,16]]]</script>
+<script>
+const root=document.documentElement;
+const setTheme=t=>{root.dataset.theme=t;document.getElementById('theme').textContent=t=='dark'?'☀️ Tema terang':'🌙 Tema gelap'};
+let saved;try{saved=localStorage.getItem('tema')}catch(e){}
+setTheme(saved||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+document.getElementById('theme').onclick=()=>{const t=root.dataset.theme=='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('tema',t)}catch(e){}};
+const CH=['Dine In','Take Away','ESB Order','GoFood','GrabFood','ShopeeFood'];
+const MET={tc:'TC',ac:'AC',omset:'Omset',off:'Offline',on:'Online',avg:'Rata-rata/hari'};
+const $=id=>document.getElementById(id),sum=a=>a.reduce((x,y)=>x+y,0);
+const num=v=>Math.round(v).toLocaleString('id-ID'),rp=v=>'Rp'+num(v),pct=(a,b)=>b?(a/b*100).toLocaleString('id-ID',{maximumFractionDigits:1})+'%':'0%';
+let REC=JSON.parse($('rec').textContent),DATA=[],W={a:1,b:0,max:1,nd:[1,1]},S,M='tc';
+const init=()=>S={o:'',sort:8,asc:false};init();
+const mon=r=>r[1].slice(5,7),dy=r=>+r[1].slice(8);
+function build(){
+ W.max=Math.max(1,...REC.filter(r=>mon(r)=='12').map(dy));
+ if(!W.b||W.b>W.max)W.b=W.max;if(W.a>W.b)W.a=W.b;
+ const inw=(r,m)=>mon(r)==m&&dy(r)>=W.a&&dy(r)<=W.b,z=()=>[0,0,0,0,0,0];
+ DATA=[...new Set(REC.map(r=>r[0]))].map(n=>{const o={n,p:z(),v:z(),pt:z(),t:z()};
+  for(const r of REC)if(r[0]==n)for(const[m,a,b]of[['11','p','pt'],['12','v','t']])if(inw(r,m)){r[2].forEach((x,c)=>o[a][c]+=x);r[3].forEach((x,c)=>o[b][c]+=x)}
+  return o});
+ W.nd=['11','12'].map(m=>new Set(REC.filter(r=>inw(r,m)).map(r=>r[1])).size||1)}
+const pick=(a,m)=>sum(a.map((v,c)=>(m=='off'&&c>1)||(m=='on'&&c<2)?0:v));
+const val=(os,m,s)=>{const f=(k,x)=>sum(os.map(o=>pick(o[k],x))),tc=f(s?'t':'pt','all');
+ return m=='tc'?tc:m=='ac'?(tc?f(s?'v':'p','all')/tc:null):m=='avg'?f(s?'v':'p','all')/W.nd[s]:f(s?'v':'p',m)};
+const pair=(os,m)=>[val(os,m,0),val(os,m,1)];
+const fmt=(v,m)=>v==null?'–':m=='tc'?num(v):rp(v);
+const diff=([a,b])=>a==null||b==null||!a?'–':`<span style="color:${b>=a?'#1f9d55':'#d6453b'}">${b>=a?'▲':'▼'} ${pct(Math.abs(b-a),a)}</span>`;
+const delta=(p,m)=>p[0]==null||p[1]==null?'–':(p[1]<p[0]?'−':'+')+fmt(Math.abs(p[1]-p[0]),m);
+const th=f=>`<thead><tr>${[f,'November','Desember','Selisih','%'].map(x=>`<th>${x}</th>`).join('')}</tr></thead>`;
+function cmp(){const sel=DATA.filter(o=>!S.o||o.n==S.o);
+ $('cc').innerHTML=['omset','avg','tc','ac'].map(m=>{const p=pair(sel,m);return`<button class="ch" data-m="${m}"><span>${MET[m]} Desember</span><b>${fmt(p[1],m)}</b><span>Nov: ${fmt(p[0],m)} ${diff(p)}</span></button>`}).join('');
+ $('oo').innerHTML=th('Kanal')+'<tbody>'+['off','on','omset'].map(m=>{const p=pair(sel,m);return`<tr data-m="${m}"><td>${m=='omset'?'<b>Total</b>':MET[m]}</td><td>${fmt(p[0],m)}</td><td>${fmt(p[1],m)}</td><td>${delta(p,m)}</td><td>${diff(p)}</td></tr>`}).join('')+'</tbody>';
+ $('tabs').innerHTML=Object.keys(MET).map(m=>`<button data-m="${m}" class="${M==m?'on':''}">${MET[m]}</button>`).join(' ');
+ $('dh').textContent='Per outlet: '+MET[M];
+ $('po').innerHTML=th('Outlet')+'<tbody>'+DATA.map(o=>({o,p:pair([o],M)})).sort((a,b)=>(b.p[1]??-1)-(a.p[1]??-1)).map(({o,p})=>`<tr><td>${o.n}</td><td>${fmt(p[0],M)}</td><td>${fmt(p[1],M)}</td><td>${delta(p,M)}</td><td>${diff(p)}</td></tr>`).join('')+'</tbody>'}
+function render(){if(S.o&&!DATA.some(o=>o.n==S.o))S.o='';
+ const sel=DATA.filter(o=>!S.o||o.n==S.o),tot=CH.map((_,c)=>sum(sel.map(o=>o.v[c]))),all=sum(tot),top=tot.indexOf(Math.max(...tot));
+ $('big').textContent=rp(all);$('sub').textContent=`${S.o||'Semua outlet Pusat'}, tanggal ${W.a}–${W.b} Desember vs November`;
+ $('out').innerHTML='<option value="">Semua outlet</option>'+DATA.map(o=>`<option ${o.n==S.o?'selected':''}>${o.n}</option>`).join('');
+ const opt=v=>Array.from({length:W.max},(_,i)=>`<option ${i+1==v?'selected':''}>${i+1}</option>`).join('');$('da').innerHTML=opt(W.a);$('db').innerHTML=opt(W.b);
+ const rank=DATA.map(o=>({o,t:sum(o.v)})).sort((a,b)=>b.t-a.t);rank.forEach((r,i)=>r.r=i+1);
+ const key=r=>S.sort==0?r.r:S.sort==1?r.o.n:S.sort==8?r.t:r.o.v[S.sort-2];
+ const rows=rank.slice().sort((a,b)=>{const x=key(a),y=key(b);return(typeof x=='string'?x.localeCompare(y):x-y)*(S.asc?1:-1)});
+ $('tb').innerHTML='<thead><tr>'+['No','Outlet',...CH,'Total'].map((h,i)=>`<th data-s="${i}">${h}${S.sort==i?(S.asc?' ▲':' ▼'):''}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>`<tr tabindex="0" data-o="${r.o.n}"><td>${r.r}</td><td>${r.o.n}</td>${r.o.v.map(v=>`<td>${num(v)}</td>`).join('')}<td><b>${num(r.t)}</b></td></tr>`).join('')+'</tbody><tfoot><tr><td></td><td>Total</td>'+CH.map((_,c)=>`<td>${num(sum(rows.map(r=>r.o.v[c])))}</td>`).join('')+`<td>${num(sum(rows.map(r=>r.t)))}</td></tr></tfoot>`;
+ cmp()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-m],[data-s],[data-o],#reset');if(!t)return;const d=t.dataset;
+ if(d.m){M=d.m;cmp();if(t.closest('#cc,#oo'))$('dh').scrollIntoView({behavior:'smooth',block:'center'});return}
+ if(t.id=='reset'){init();W.a=1;W.b=0;build()}else if(d.s){const i=+d.s;S.asc=S.sort==i?!S.asc:i<2;S.sort=i}else{S.o=S.o==d.o?'':d.o;scrollTo({top:0,behavior:'smooth'})}render()});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.dataset.o)e.target.click()});
+$('out').onchange=e=>{S.o=e.target.value;render()};
+$('da').onchange=e=>{W.a=+e.target.value;if(W.a>W.b)W.b=W.a;build();render()};
+$('db').onchange=e=>{W.b=+e.target.value;if(W.a>W.b)W.a=W.b;build();render()};
+build();render();
+</script></body></html>
